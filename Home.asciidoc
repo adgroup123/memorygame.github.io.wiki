@@ -1,0 +1,2 @@
+Welcome to the memorygame.github.io
+Play and resize your memory.
